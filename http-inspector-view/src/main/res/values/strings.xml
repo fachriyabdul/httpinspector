@@ -1,0 +1,7 @@
+<resources>
+    <string name="http_inspector_title">HTTP Inspector</string>
+    <string name="http_inspector_empty">No requests captured yet.</string>
+    <string name="http_inspector_clear">Clear logs</string>
+    <string name="http_inspector_back">Back</string>
+    <string name="http_inspector_close">Close</string>
+</resources>
